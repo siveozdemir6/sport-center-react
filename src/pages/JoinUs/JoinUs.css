@@ -1,0 +1,275 @@
+.join-us-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.join-us-section {
+  flex: 1;
+  padding: 8rem 2rem 4rem;
+  background: linear-gradient(180deg, #EEF8FB 0%, white 100%);
+}
+
+.join-us-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.join-us-content {
+  margin-top: 3rem;
+}
+
+.registration-form {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  margin-bottom: 3rem;
+}
+
+.form-section {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #eee;
+}
+
+.form-section:last-of-type {
+  border-bottom: none;
+}
+
+.form-section h3 {
+  color: #355592;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  color: #355592;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 0.875rem 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #EEF8FB;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #F5A623;
+  box-shadow: 0 0 0 3px rgba(245, 166, 35, 0.2);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Membership Selection */
+.membership-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.membership-option {
+  position: relative;
+  cursor: pointer;
+}
+
+.membership-option input {
+  position: absolute;
+  opacity: 0;
+}
+
+.membership-content {
+  padding: 1.5rem;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+  background-color: white;
+}
+
+.membership-option:hover .membership-content,
+.membership-option.selected .membership-content {
+  border-color: #F5A623;
+  background-color: #FFF9F0;
+}
+
+.membership-option input:checked + .membership-content {
+  border-color: #F5A623;
+  background-color: #FFF9F0;
+}
+
+.membership-content h4 {
+  color: #355592;
+  margin-bottom: 0.5rem;
+}
+
+.membership-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #F5A623;
+}
+
+.membership-price span {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 400;
+}
+
+/* Checkbox Styling */
+.checkbox-group {
+  margin-bottom: 1rem;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #F5A623;
+}
+
+.checkbox-label span {
+  color: #666;
+}
+
+/* Submit Button */
+.registration-form .submit-btn {
+  width: 100%;
+  padding: 1.25rem;
+  background-color: #F5A623;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.registration-form .submit-btn:hover {
+  background-color: #e09000;
+  transform: translateY(-2px);
+}
+
+/* Benefits Section */
+.benefits-section h3 {
+  color: #355592;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.benefit-card {
+  background: linear-gradient(135deg, #355592 0%, #4a6ba8 100%);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(53, 85, 146, 0.3);
+}
+
+.benefit-card h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.benefit-card p {
+  opacity: 0.9;
+  font-size: 0.9rem;
+}
+
+/* Success Message */
+.success-message {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #4CAF50;
+  color: white;
+  padding: 2rem 3rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  animation: fadeIn 0.3s ease;
+}
+
+.success-message h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .membership-options {
+    grid-template-columns: 1fr;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .registration-form {
+    padding: 1.5rem;
+  }
+}

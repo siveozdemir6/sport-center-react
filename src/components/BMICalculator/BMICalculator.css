@@ -1,0 +1,146 @@
+.bmi-calculator {
+  padding: 5rem 2rem;
+  background-color: white;
+}
+
+.bmi-calculator .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.bmi-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.bmi-left {
+  padding: 2rem;
+  background-color: #EEF8FB;
+  border-radius: 15px;
+}
+
+.bmi-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bmi-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.bmi-input-group label {
+  font-weight: 600;
+  color: #355592;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid #ddd;
+  transition: border-color 0.3s ease;
+}
+
+.input-wrapper:focus-within {
+  border-color: #F5A623;
+}
+
+.bmi-input-group input {
+  flex: 1;
+  padding: 1rem;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.bmi-input-group .unit {
+  padding: 1rem;
+  background-color: #f5f5f5;
+  color: #666;
+  font-weight: 500;
+}
+
+.bmi-calculate-btn {
+  background-color: #F5A623;
+  color: white;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.bmi-calculate-btn:hover {
+  background-color: #e09000;
+}
+
+.bmi-result {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.bmi-result h3 {
+  color: #355592;
+  font-size: 1.3rem;
+}
+
+.bmi-value {
+  color: #F5A623;
+  font-size: 2rem;
+}
+
+.bmi-category {
+  color: #666;
+  margin-top: 0.5rem;
+}
+
+.bmi-right {
+  position: relative;
+}
+
+.bmi-scale {
+  position: relative;
+}
+
+.bmi-scale img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.bmi-indicator {
+  position: absolute;
+  bottom: 10%;
+  transform: translateX(-50%);
+  transition: left 0.5s ease;
+}
+
+.indicator-triangle {
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-bottom: 25px solid #F5A623;
+}
+
+@media (max-width: 768px) {
+  .bmi-content {
+    grid-template-columns: 1fr;
+  }
+
+  .bmi-right {
+    order: -1;
+  }
+}
